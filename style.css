@@ -358,3 +358,31 @@ ul {
     font-size: 22px;
   }
 }
+
+
+
+
+
+/* Tarjetas de Bootstrap */
+.card {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #F2F5F7;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: #D5D6A0;
+    margin-bottom: 8px;
+}
