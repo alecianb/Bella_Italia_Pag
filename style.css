@@ -279,3 +279,82 @@ ul {
     flex-direction: column;
   }
 }
+
+
+/* Tablets y pantallas medianas */
+@media (max-width: 1199px) {
+  .menu__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home__title {
+    font-size: 38px;
+  }
+
+  .footer {
+    flex-wrap: wrap;
+  }
+}
+
+/* Celulares */
+@media (max-width: 767px) {
+  .header {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .main-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .home {
+    min-height: 280px;
+    padding: 35px 5%;
+  }
+
+  .home__title {
+    font-size: 30px;
+  }
+
+  .menu__list {
+    grid-template-columns: 1fr;
+  }
+
+  .footer {
+    flex-direction: column;
+  }
+}
+
+/* Celulares pequeños */
+@media (max-width: 480px) {
+  body {
+    padding: 0 4%;
+  }
+
+  .home__title {
+    font-size: 25px;
+  }
+
+  .menu__title,
+  .about__title,
+  .contact__title {
+    font-size: 28px;
+  }
+
+  .list-item__link {
+    font-size: 13px;
+  }
+}
+
+/* Pantallas muy pequeñas */
+@media (max-width: 320px) {
+  .main-list {
+    gap: 10px;
+  }
+
+  .home__title {
+    font-size: 22px;
+  }
+}
